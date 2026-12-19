@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mandar Financial Holdings | Corporate Workplace</title>
+<style>
+:root{--navy:#14263d;--navy2:#1d3553;--blue:#2764a5;--bg:#f3f6fa;--panel:#fff;--line:#e3e9f0;--text:#1d2939;--muted:#667085;--green:#16845b;--amber:#a15c07;--red:#b42318;--shadow:0 5px 20px rgba(20,38,61,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,Segoe UI,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.sidebar{background:var(--navy);color:#eaf0f7;padding:22px 14px;display:flex;flex-direction:column;gap:22px}.brand{padding:0 10px}.brand strong{display:block;font-size:16px;letter-spacing:.2px}.brand small{color:#aebed0}.profile{display:flex;align-items:center;gap:10px;padding:12px 10px;background:#ffffff12;border:1px solid #ffffff18;border-radius:12px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#dbeafe;color:#173b64;font-weight:800}.profile select{width:100%;background:transparent;border:0;color:#fff;font-weight:600;outline:none}.profile option{color:#111}.navgroup{display:grid;gap:5px}.navlabel{font-size:10px;letter-spacing:1.2px;color:#91a5bc;padding:0 11px 5px;text-transform:uppercase}.navbtn{width:100%;border:0;background:transparent;color:#cbd7e4;text-align:left;padding:10px 11px;border-radius:8px;display:flex;gap:11px;align-items:center}.navbtn:hover,.navbtn.active{background:#ffffff19;color:white}.navbtn span:first-child{width:18px;text-align:center}.sidefoot{margin-top:auto;color:#8fa3ba;font-size:11px;padding:10px}.main{min-width:0}.topbar{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:4}.crumb{font-weight:700}.topright{display:flex;align-items:center;gap:12px;color:var(--muted)}.pill{border-radius:99px;padding:5px 9px;background:#eef4fb;color:#285b91;font-size:11px;font-weight:700}.content{padding:28px 30px 50px;max-width:1500px;margin:auto}.welcome{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:22px}.welcome h1{margin:0 0 5px;font-size:25px;letter-spacing:-.5px}.muted{color:var(--muted)}.small{font-size:12px}.btn{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:8px;padding:9px 13px;font-weight:650}.btn:hover{background:#f8fafc}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.dark{background:var(--navy);color:#fff;border-color:var(--navy)}.btn:disabled{opacity:.45;cursor:not-allowed}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow);min-width:0}.statlabel{font-size:12px;color:var(--muted);font-weight:600}.statvalue{font-size:25px;font-weight:800;margin:6px 0 1px;letter-spacing:-.5px}.statnote{font-size:11px;color:var(--muted)}.two{grid-template-columns:1.35fr 1fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:0 0 13px;gap:10px}.sectionhead h2{font-size:16px;margin:0}.sectionhead h3{font-size:14px;margin:0}.task{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.task:last-child{border-bottom:0}.taskicon{width:34px;height:34px;border-radius:9px;background:#edf3fa;display:grid;place-items:center;flex:none}.taskbody{flex:1;min-width:0}.taskbody strong{display:block}.taskmeta{font-size:11px;color:var(--muted);margin-top:3px}.status{font-size:10px;font-weight:800;padding:4px 7px;border-radius:99px;white-space:nowrap;background:#eef2f6;color:#526071}.status.open{background:#fff2d9;color:#8a5200}.status.done{background:#e3f5ed;color:#13764e}.status.review{background:#e8effb;color:#285b91}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;min-width:560px;background:#fff}th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:12px}th{background:#f8fafc;color:#536273;font-size:10px;text-transform:uppercase;letter-spacing:.7px}tr:last-child td{border-bottom:0}.right{text-align:right}.positive{color:var(--green);font-weight:700}.negative{color:var(--red);font-weight:700}.bar{height:7px;background:#edf1f5;border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;background:#3274b9;border-radius:99px}.page{display:none}.page.active{display:block}.notice{padding:12px 14px;background:#fff8e8;border:1px solid #f2dfb4;border-radius:9px;color:#754b08;font-size:12px;margin-bottom:16px}.info{padding:12px 14px;background:#eef5fc;border:1px solid #d7e6f5;border-radius:9px;color:#315c83;font-size:12px;margin-bottom:16px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:grid;gap:5px}.field label{font-size:11px;font-weight:700;color:#536273}.field input,.field select,.field textarea{width:100%;padding:10px;border:1px solid #d6dee8;border-radius:8px;background:white;color:var(--text)}.field textarea{min-height:100px;resize:vertical}.field.full{grid-column:1/-1}.detail{display:grid;grid-template-columns:1fr 1fr;gap:12px}.detailbox{padding:12px;background:#f8fafc;border-radius:9px}.detailbox b{display:block;font-size:11px;color:var(--muted);margin-bottom:3px}.email{border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px;background:white}.email h3{margin:0 0 5px;font-size:14px}.email p{margin:8px 0 0;color:#475467;white-space:pre-wrap}.emailhead{display:flex;justify-content:space-between;gap:10px}.empty{padding:30px;text-align:center;color:var(--muted)}.kpi{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.kpi:last-child{border:0}.tag{font-size:10px;padding:3px 7px;border-radius:5px;background:#f0f3f7;color:#536273}.modalback{position:fixed;inset:0;background:#10203380;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.modalback.show{display:flex}.modal{background:#fff;border-radius:14px;padding:20px;width:min(680px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #0003}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.modalhead h2{margin:0;font-size:18px}.x{border:0;background:#f1f4f7;border-radius:7px;padding:6px 10px}.feedback{margin-top:12px;padding:12px;border-radius:9px;background:#f5f8fb;border:1px solid var(--line)}.score{font-size:24px;font-weight:800}.footer{text-align:center;color:#98a2b3;font-size:11px;padding:25px 0 0}
+@media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{padding:12px;gap:10px}.brand{display:none}.profile{max-width:360px}.navgroup{display:flex;overflow:auto}.navlabel{display:none}.navbtn{width:auto;white-space:nowrap}.sidefoot{display:none}.topbar{position:static;padding:0 17px}.content{padding:20px 16px}.stats{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:560px){.welcome{display:block}.welcome .btn{margin-top:12px}.stats{gap:9px}.statvalue{font-size:21px}.three,.formgrid,.detail{grid-template-columns:1fr}.content{padding:16px 11px}.topbar{height:55px}.topright .pill{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><strong>MANDAR FINANCIAL</strong><small>HOLDINGS, INC. · WORKPLACE</small></div>
+  <div class="profile"><div class="avatar" id="avatar">JM</div><div style="flex:1;min-width:0"><select id="employeeSelect" aria-label="Switch simulated employee"></select><div class="small" style="color:#aebed0" id="roleLabel">Junior Financial Analyst</div></div></div>
+  <div class="navgroup">
+    <div class="navlabel">Workplace</div>
+    <button class="navbtn active" data-page="dashboard"><span>▦</span> Dashboard</button>
+    <button class="navbtn" data-page="inbox"><span>✉</span> Company inbox</button>
+    <button class="navbtn" data-page="assignments"><span>▤</span> Assignments</button>
+    <button class="navbtn" data-page="departments"><span>▥</span> Departments</button>
+    <button class="navbtn" data-page="company"><span>⌂</span> Company profile</button>
+  </div>
+  <div class="navgroup">
+    <div class="navlabel">Finance workspace</div>
+    <button class="navbtn" data-page="financials"><span>▧</span> Financial statements</button>
+    <button class="navbtn" data-page="analytics"><span>◫</span> Analytics & KPIs</button>
+    <button class="navbtn" data-page="documents"><span>▣</span> Documents</button>
+  </div>
+  <div class="navgroup">
+    <div class="navlabel">Career</div>
+    <button class="navbtn" data-page="performance"><span>★</span> Performance</button>
+    <button class="navbtn" data-page="career"><span>↗</span> Career pathway</button>
+  </div>
+  <div class="sidefoot">TRAINING ENVIRONMENT · V1.0<br>Fictional company and records</div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="crumb" id="crumb">Dashboard / Overview</div><div class="topright"><span class="pill">SIMULATION MODE</span><span id="today"></span></div></header>
+<div class="content">
+<section class="page active" id="page-dashboard">
+  <div class="welcome"><div><div class="small muted">MONDAY · CORPORATE FINANCE DIVISION</div><h1 id="welcomeTitle">Good morning, Joshua</h1><div class="muted">Here is your workplace overview for the current training period.</div></div><button class="btn primary" onclick="navigate('assignments')">View my assignments →</button></div>
+  <div class="grid stats">
+    <div class="card"><div class="statlabel">Open assignments</div><div class="statvalue" id="statOpen">3</div><div class="statnote">Tasks awaiting submission</div></div>
+    <div class="card"><div class="statlabel">Completed assignments</div><div class="statvalue" id="statDone">0</div><div class="statnote">Approved or evaluated</div></div>
+    <div class="card"><div class="statlabel">Latest assessment</div><div class="statvalue" id="statScore">—</div><div class="statnote">Out of 100 points</div></div>
+    <div class="card"><div class="statlabel">Current position</div><div class="statvalue" style="font-size:17px;margin-top:12px" id="statRole">Junior Analyst</div><div class="statnote">Corporate Finance</div></div>
+  </div>
+  <div class="grid two">
+    <div class="card"><div class="sectionhead"><h2>Priority assignments</h2><button class="btn" onclick="navigate('assignments')">View all</button></div><div id="dashboardTasks"></div></div>
+    <div class="card"><div class="sectionhead"><h2>Messages from management</h2><button class="btn" onclick="navigate('inbox')">Open inbox</button></div><div id="dashboardEmails"></div></div>
+  </div>
+  <div class="grid two" style="margin-top:16px">
+    <div class="card"><div class="sectionhead"><h2>Company snapshot · November</h2><span class="tag">PHP</span></div><div class="kpi"><span>Revenue</span><b>₱12,000,000</b></div><div class="kpi"><span>Gross profit</span><b>₱4,200,000</b></div><div class="kpi"><span>Operating profit (EBIT)</span><b>₱1,350,000</b></div><div class="kpi"><span>Net income</span><b>₱850,000</b></div></div>
+    <div class="card"><div class="sectionhead"><h2>Training notice</h2><span class="tag">Important</span></div><p class="muted">All submissions must show formulas, source assumptions, analysis and a defensible recommendation. A polished report without correct calculations will not pass review.</p><div class="info" style="margin:0">Use the company documents as the source of truth. Do not invent missing information; identify it as a limitation and request clarification.</div></div>
+  </div>
+</section>
+<section class="page" id="page-inbox">
+  <div class="welcome"><div><h1>Company inbox</h1><div class="muted">Internal correspondence and management instructions.</div></div><button class="btn primary" onclick="openCompose()">＋ Compose message</button></div>
+  <div id="emailList"></div>
+</section>
+<section class="page" id="page-assignments">
+  <div class="welcome"><div><h1>Assignments & deliverables</h1><div class="muted">Review instructions, prepare your work and submit it for manager evaluation.</div></div><span class="pill">STRICT REVIEW</span></div>
+  <div class="notice">Assessment standard: evidence-based work only. Unsupported assumptions, unexplained formulas and unclear recommendations will reduce your score.</div>
+  <div id="assignmentList"></div>
+</section>
+<section class="page" id="page-departments">
+  <div class="welcome"><div><h1>Corporate departments</h1><div class="muted">Organization structure and responsibilities.</div></div></div>
+  <div class="grid three" id="departmentGrid"></div>
+</section>
+<section class="page" id="page-company">
+  <div class="welcome"><div><h1>Company profile</h1><div class="muted">Corporate overview and simulated governance framework.</div></div></div>
+  <div class="grid two">
+    <div class="card"><h2>Mandar Financial Holdings, Inc.</h2><span class="pill">FICTIONAL TRAINING CORPORATION</span><p>A simulated Philippine holding company with retail, property, logistics and investment divisions. All financial figures, officers, communications and transactions in this prototype are invented for educational use.</p><div class="kpi"><span>Headquarters</span><b>Makati City, Philippines</b></div><div class="kpi"><span>Currency</span><b>Philippine Peso (PHP)</b></div><div class="kpi"><span>Fiscal year</span><b>January–December</b></div><div class="kpi"><span>Simulated employees</span><b>250</b></div></div>
+    <div class="card"><h2>Business divisions</h2><div class="kpi"><span>Mandar Retail</span><b>Retail operations</b></div><div class="kpi"><span>Mandar Properties</span><b>Property management</b></div><div class="kpi"><span>Mandar Logistics</span><b>Transportation</b></div><div class="kpi"><span>Mandar Investments</span><b>Corporate investments</b></div><h3 style="margin-top:20px">Governance note</h3><p class="muted small">Training scenarios may reference Philippine SEC, BIR, PFRS and corporate governance concepts. This application is not an SEC service, legal filing tool or source of legal advice.</p></div>
+  </div>
+</section>
+<section class="page" id="page-financials">
+  <div class="welcome"><div><h1>Financial statements</h1><div class="muted">Illustrative November management accounts · PHP.</div></div><button class="btn" onclick="downloadCSV()">Export income statement CSV</button></div>
+  <div class="notice">These are fictional management figures for practice. They are not audited financial statements. The line items below reconcile to the stated net income.</div>
+  <div class="card" style="margin-bottom:16px"><div class="sectionhead"><h2>Income statement — November</h2><span class="tag">₱ PHP</span></div><div class="tablewrap"><table><thead><tr><th>Account</th><th class="right">Amount</th></tr></thead><tbody id="incomeRows"></tbody></table></div></div>
+  <div class="grid two">
+    <div class="card"><h2>Balance sheet — November 30</h2><div class="tablewrap"><table><thead><tr><th>Account</th><th class="right">Amount</th></tr></thead><tbody><tr><td>Cash and cash equivalents</td><td class="right">₱2,100,000</td></tr><tr><td>Trade receivables</td><td class="right">₱1,450,000</td></tr><tr><td>Inventory</td><td class="right">₱1,200,000</td></tr><tr><td>Property and equipment, net</td><td class="right">₱5,250,000</td></tr><tr><td><b>Total assets</b></td><td class="right"><b>₱10,000,000</b></td></tr><tr><td>Trade payables</td><td class="right">₱1,300,000</td></tr><tr><td>Current borrowings</td><td class="right">₱700,000</td></tr><tr><td>Long-term debt</td><td class="right">₱2,000,000</td></tr><tr><td>Share capital and retained earnings</td><td class="right">₱6,000,000</td></tr><tr><td><b>Total liabilities and equity</b></td><td class="right"><b>₱10,000,000</b></td></tr></tbody></table></div></div>
+    <div class="card"><h2>Cash flow summary — November</h2><div class="kpi"><span>Net cash from operating activities</span><b>₱620,000</b></div><div class="kpi"><span>Net cash used in investing activities</span><b class="negative">(₱350,000)</b></div><div class="kpi"><span>Net cash used in financing activities</span><b class="negative">(₱120,000)</b></div><div class="kpi"><span>Net increase in cash</span><b class="positive">₱150,000</b></div><p class="small muted">Opening cash: ₱1,950,000 · Closing cash: ₱2,100,000. Simplified training summary.</p></div>
+  </div>
+</section>
+<section class="page" id="page-analytics">
+  <div class="welcome"><div><h1>Analytics & KPIs</h1><div class="muted">Interpret performance; do not confuse accounting profit with cash generation.</div></div></div>
+  <div class="grid three">
+    <div class="card"><div class="statlabel">Gross profit margin</div><div class="statvalue">35.0%</div><div class="statnote">₱4.2M / ₱12M revenue</div></div>
+    <div class="card"><div class="statlabel">Operating margin</div><div class="statvalue">11.25%</div><div class="statnote">₱1.35M / ₱12M revenue</div></div>
+    <div class="card"><div class="statlabel">Net profit margin</div><div class="statvalue">7.08%</div><div class="statnote">₱850K / ₱12M revenue</div></div>
+  </div>
+  <div class="grid two" style="margin-top:16px">
+    <div class="card"><h2>Profitability indicators</h2><div class="kpi"><span>Revenue</span><b>₱12,000,000</b></div><div class="kpi"><span>Cost of sales</span><b>₱7,800,000</b></div><div class="kpi"><span>Gross profit</span><b>₱4,200,000</b></div><div class="kpi"><span>Operating expenses</span><b>₱2,850,000</b></div><div class="kpi"><span>EBIT</span><b>₱1,350,000</b></div><div class="kpi"><span>Interest and tax combined (simplified)</span><b>₱500,000</b></div><div class="kpi"><span>Net income</span><b>₱850,000</b></div></div>
+    <div class="card"><h2>Analyst's interpretation checklist</h2><p class="muted">Before recommending action, ask:</p><ul><li>Is the change price-driven, volume-driven or mix-driven?</li><li>Is it recurring or one-off?</li><li>Does the variance compare actuals with a valid budget?</li><li>What is the effect on cash flow and working capital?</li><li>What evidence supports the proposed corrective action?</li></ul><div class="info">Do not infer a trend from one month of data. Request comparative periods and budget details.</div></div>
+  </div>
+</section>
+<section class="page" id="page-documents">
+  <div class="welcome"><div><h1>Corporate document center</h1><div class="muted">Reference materials available to employees in the simulation.</div></div></div>
+  <div class="grid two" id="documentGrid"></div>
+</section>
+<section class="page" id="page-performance">
+  <div class="welcome"><div><h1>Performance & evaluation</h1><div class="muted">Your submitted work, assessment scores and improvement areas.</div></div></div>
+  <div class="grid stats"><div class="card"><div class="statlabel">Assignments submitted</div><div class="statvalue" id="perfSubmitted">0</div></div><div class="card"><div class="statlabel">Approved</div><div class="statvalue" id="perfApproved">0</div></div><div class="card"><div class="statlabel">Average score</div><div class="statvalue" id="perfAverage">—</div></div><div class="card"><div class="statlabel">Current level</div><div class="statvalue" style="font-size:18px">Foundation</div></div></div>
+  <div class="card"><h2>Strict assessment rubric</h2><div class="tablewrap"><table><thead><tr><th>Criterion</th><th class="right">Weight</th><th>Standard</th></tr></thead><tbody><tr><td>Financial accuracy</td><td class="right">25</td><td>Correct formulas, calculations and reconciliations</td></tr><tr><td>Analytical reasoning</td><td class="right">25</td><td>Evidence-based interpretation and causal analysis</td></tr><tr><td>Decision-making</td><td class="right">20</td><td>Feasible, quantified and risk-aware recommendations</td></tr><tr><td>Professional communication</td><td class="right">15</td><td>Clear, concise and appropriately structured</td></tr><tr><td>Technical terminology</td><td class="right">10</td><td>Correct finance and accounting language</td></tr><tr><td>Attention to detail</td><td class="right">5</td><td>Units, periods, assumptions and completeness</td></tr></tbody></table></div><div id="evaluationHistory" style="margin-top:14px"></div></div>
+</section>
+<section class="page" id="page-career">
+  <div class="welcome"><div><h1>Career pathway</h1><div class="muted">Simulated milestones; not a real promotion or professional credential.</div></div></div>
+  <div class="card"><div class="task"><div class="taskicon">1</div><div class="taskbody"><strong>Junior Financial Analyst</strong><div class="taskmeta">Current training role · Financial schedules, reporting and basic analysis</div></div><span class="status open">Current</span></div><div class="task"><div class="taskicon">2</div><div class="taskbody"><strong>Financial Analyst</strong><div class="taskmeta">Independent analysis, budgets and forecasting</div></div><span class="status">Future</span></div><div class="task"><div class="taskicon">3</div><div class="taskbody"><strong>Senior Financial Analyst</strong><div class="taskmeta">Complex models, scenario analysis and management advice</div></div><span class="status">Future</span></div><div class="task"><div class="taskicon">4</div><div class="taskbody"><strong>Finance Manager</strong><div class="taskmeta">Team leadership, financial planning and controls</div></div><span class="status">Future</span></div><div class="task"><div class="taskicon">5</div><div class="taskbody"><strong>Financial Controller / Finance Director</strong><div class="taskmeta">Financial governance, reporting and strategic leadership</div></div><span class="status">Future</span></div><div class="task"><div class="taskicon">6</div><div class="taskbody"><strong>Chief Financial Officer</strong><div class="taskmeta">Enterprise financial strategy, capital allocation and executive oversight</div></div><span class="status">Long-term goal</span></div></div>
+  <div class="info" style="margin-top:16px">Real finance roles typically require relevant education, work experience, strong ethics and demonstrated competence. The simulator is practice, not a guarantee of employment or promotion.</div>
+</section>
+<div class="footer">MANDAR FINANCIAL HOLDINGS, INC. · FICTIONAL EDUCATIONAL SIMULATION · NO REAL TRANSACTIONS</div>
+</div></main></div>
+<div class="modalback" id="modalBack"><div class="modal"><div class="modalhead"><h2 id="modalTitle">Assignment</h2><button class="x" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<script>
+const employees=[
+{id:"joshua",name:"Joshua Mandar",initials:"JM",role:"Junior Financial Analyst",dept:"Corporate Finance"},
+{id:"adrian",name:"Adrian Reyes",initials:"AR",role:"Finance Manager",dept:"Corporate Finance"},
+{id:"maria",name:"Maria Santos",initials:"MS",role:"Accounting Manager",dept:"Accounting"},
+{id:"daniel",name:"Daniel Cruz",initials:"DC",role:"Treasury Manager",dept:"Treasury"},
+{id:"patricia",name:"Patricia Lim",initials:"PL",role:"Internal Audit Manager",dept:"Internal Audit"},
+{id:"richard",name:"Richard Mendoza",initials:"RM",role:"Chief Financial Officer",dept:"Executive Management"},
+{id:"elena",name:"Elena Garcia",initials:"EG",role:"HR Manager",dept:"Human Resources"}
+];
+const departments=[
+["Executive Management","CEO, CFO and executive leadership","Corporate strategy, capital allocation oversight, performance review and board reporting.","Richard Mendoza · CFO"],
+["Corporate Finance","Finance Manager and financial analysts","Capital structure, investment analysis, financial strategy and management decision support.","Adrian Reyes · Finance Manager"],
+["FP&A","FP&A analysts and planning lead","Annual operating plans, rolling forecasts, variance analysis and KPI reporting.","Finance planning team"],
+["Accounting & Reporting","Accounting Manager and accountants","General ledger, close process, reconciliations, financial statements and reporting controls.","Maria Santos · Accounting Manager"],
+["Treasury","Treasury Manager and treasury analysts","Cash positioning, liquidity forecasts, banking relationships and debt schedules.","Daniel Cruz · Treasury Manager"],
+["Internal Audit","Internal Audit Manager and audit analysts","Risk-based assurance, process walkthroughs, control testing and findings follow-up.","Patricia Lim · Internal Audit Manager"],
+["Risk Management","Risk Manager and analysts","Identify, assess and monitor financial, operational and strategic risks.","Risk management team"],
+["Compliance","Compliance Manager and officers","Monitor relevant corporate, regulatory and internal policy obligations.","Compliance team"]
+];
+let assignments=[
+{id:"A001",title:"November operating expense variance analysis",dept:"Corporate Finance",priority:"High",status:"Open",due:"Training Day 1",from:"Adrian Reyes",desc:"Analyze the November operating expense movement against the prior month and explain the effect on operating profitability. Identify the information still needed before recommending cost action.",deliver:"Submit a concise analyst report containing: (1) peso and percentage change, (2) operating margin calculation, (3) at least three plausible cost drivers clearly labeled as unverified, (4) data requests needed to verify causes, and (5) a justified recommendation.",data:"Previous month revenue ₱10,000,000; current month revenue ₱12,000,000. Previous month operating expenses ₱2,500,000; current month operating expenses ₱2,850,000. Previous month EBIT ₱1,500,000; current month EBIT ₱1,350,000.",criteria:"Correct expense variance and growth; compare operating margin; distinguish facts from hypotheses; request budget/volume/price data; avoid unsupported cost-cutting."},
+{id:"A002",title:"Prepare a simplified income statement",dept:"Accounting & Reporting",priority:"Medium",status:"Open",due:"Training Day 2",from:"Maria Santos",desc:"Prepare a structured income statement using the November management figures.",deliver:"Show revenue, cost of sales, gross profit, operating expenses, EBIT, interest, tax and net income. State any combined or missing line items as limitations.",data:"Revenue ₱12,000,000; cost of sales ₱7,800,000; operating expenses ₱2,850,000; interest expense ₱200,000; income tax expense ₱300,000.",criteria:"Correct subtotals; clear distinction between EBIT, profit before tax and net income; correct signs and presentation."},
+{id:"A003",title:"Short-term liquidity review",dept:"Treasury",priority:"Medium",status:"Open",due:"Training Day 3",from:"Daniel Cruz",desc:"Assess short-term liquidity using the provided balance sheet figures and identify additional information required for a sound conclusion.",deliver:"Calculate current ratio and quick ratio. Explain what each indicates and identify limitations.",data:"Cash ₱2,100,000; trade receivables ₱1,450,000; inventory ₱1,200,000; current liabilities: trade payables ₱1,300,000 and current borrowings ₱700,000.",criteria:"Correct numerator and denominator; quick assets exclude inventory; interpretation is cautious and considers receivable quality and liability timing."},
+{id:"A004",title:"Capital expenditure screening memo",dept:"Corporate Finance",priority:"High",status:"Locked",due:"Training Day 5",from:"Adrian Reyes",desc:"Screen a proposed equipment investment using discounted cash flow concepts.",deliver:"Prepare a preliminary investment memo including cash flow assumptions, discount rate rationale, NPV and key risks.",data:"Project data will be released after A001–A003 are submitted.",criteria:"Correct time value of money, cash flow timing, discounting and sensitivity analysis."}
+];
+let emails=[
+{id:"E001",from:"Adrian Reyes",to:"Joshua Mandar",subject:"Action required: November operating expense review",date:"Today · 08:30",body:"Good morning, Joshua.\n\nPlease review the November operating expense movement. Management has noted that expenses increased while operating profitability weakened. Your task is to separate verified facts from possible explanations and identify the additional records needed before proposing corrective action.\n\nPlease submit a concise report with calculations and a clear recommendation.\n\nRegards,\nAdrian Reyes\nFinance Manager",unread:true},
+{id:"E002",from:"Maria Santos",to:"Finance Department",subject:"November management accounts available",date:"Today · 08:10",body:"The simplified November management accounts have been uploaded to the Financial Statements workspace. Please note that these are illustrative internal figures for training and have not been audited.",unread:true},
+{id:"E003",from:"Patricia Lim",to:"Finance Department",subject:"Reminder: evidence and control discipline",date:"Yesterday · 16:20",body:"A reminder that expense explanations must be supported by invoices, purchase orders, approved budgets, usage records or other reliable evidence. A variance is a signal for investigation, not proof of misconduct or waste.",unread:false},
+{id:"E004",from:"Elena Garcia",to:"All simulated employees",subject:"Workplace simulation orientation",date:"Yesterday · 09:00",body:"Welcome to the Mandar Financial Holdings training workplace. This is an educational simulation. Employee profiles are fictional, and switching profiles is for role-play only. No real employment, payroll or corporate authority is created.",unread:false}
+];
+const docs=[
+["November Management Accounts","Financial statements","Illustrative internal management figures, including income statement, balance sheet and cash flow summary."],
+["Expense Variance Workpaper","FP&A template","Template for actual-versus-budget and period-on-period expense analysis."],
+["Capital Expenditure Memo","Corporate Finance template","Structure for investment rationale, cash flow assumptions, NPV, risks and recommendation."],
+["Treasury Liquidity Checklist","Treasury template","Cash forecast, maturity profile, working capital and liquidity monitoring checklist."],
+["Internal Control Evidence Guide","Internal Audit reference","Examples of supporting evidence: approvals, invoices, purchase orders, reconciliations and access logs."],
+["Philippine Compliance Learning Note","Compliance reference","Introductory learning checklist for researching SEC, BIR and applicable PFRS requirements. Verify current requirements with official sources."]
+];
+let current="joshua", submissions=JSON.parse(localStorage.getItem("mf_submissions")||"{}"), customEmails=JSON.parse(localStorage.getItem("mf_custom_emails")||"[]");
+function save(){localStorage.setItem("mf_submissions",JSON.stringify(submissions));localStorage.setItem("mf_custom_emails",JSON.stringify(customEmails))}
+function money(n){return "₱"+Number(n).toLocaleString("en-PH")}
+function getEmp(){return employees.find(e=>e.id===current)}
+function init(){
+ document.getElementById("employeeSelect").innerHTML=employees.map(e=>`<option value="${e.id}">${e.name}</option>`).join("");
+ document.getElementById("employeeSelect").value=current;
+ document.getElementById("employeeSelect").addEventListener("change",e=>{current=e.target.value;renderAll()});
+ document.getElementById("today").textContent=new Date().toLocaleDateString("en-PH",{day:"2-digit",month:"short",year:"numeric"});
+ document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.page)));
+ renderAll();
+}
+function navigate(page){
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ document.getElementById("page-"+page).classList.add("active");
+ document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.page===page));
+ const names={dashboard:"Dashboard / Overview",inbox:"Workplace / Company inbox",assignments:"Workplace / Assignments",departments:"Company / Departments",company:"Company / Profile",financials:"Finance / Statements",analytics:"Finance / Analytics",documents:"Workplace / Documents",performance:"Career / Performance",career:"Career / Pathway"};
+ document.getElementById("crumb").textContent=names[page]||page;
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function renderAll(){
+ const e=getEmp();document.getElementById("avatar").textContent=e.initials;document.getElementById("roleLabel").textContent=e.role;document.getElementById("welcomeTitle").textContent="Good morning, "+e.name.split(" ")[0];document.getElementById("statRole").textContent=e.role;
+ renderDashboard();renderAssignments();renderEmails();renderDepartments();renderFinancials();renderDocs();renderPerformance();
+}
+function mySubmission(id){return submissions[current+"_"+id]}
+function renderDashboard(){
+ const mine=assignments.filter(a=>a.status!=="Locked");const done=mine.filter(a=>mySubmission(a.id)).length;
+ document.getElementById("statOpen").textContent=mine.length-done;document.getElementById("statDone").textContent=done;
+ const scores=mine.map(a=>mySubmission(a.id)).filter(s=>s&&s.score!==undefined).map(s=>s.score);
+ document.getElementById("statScore").textContent=scores.length?Math.round(scores[scores.length-1]):"—";
+ document.getElementById("dashboardTasks").innerHTML=mine.slice(0,3).map(a=>`<div class="task"><div class="taskicon">▤</div><div class="taskbody"><strong>${a.title}</strong><div class="taskmeta">${a.id} · ${a.dept}</div></div><span class="status ${mySubmission(a.id)?'review':'open'}">${mySubmission(a.id)?'Submitted':'Open'}</span></div>`).join("");
+ document.getElementById("dashboardEmails").innerHTML=emails.slice(0,3).map(m=>`<div class="task"><div class="taskicon">✉</div><div class="taskbody"><strong>${m.subject}</strong><div class="taskmeta">${m.from} · ${m.date}</div></div></div>`).join("");
+}
+function renderAssignments(){
+ const list=document.getElementById("assignmentList");
+ list.innerHTML=assignments.map(a=>{let s=mySubmission(a.id);let locked=a.status==="Locked"&&!s;return `<div class="card" style="margin-bottom:12px"><div class="sectionhead"><div><span class="tag">${a.id}</span> <span class="tag">${a.dept}</span><h2 style="margin:8px 0 3px">${a.title}</h2><div class="small muted">Assigned by ${a.from} · ${a.due} · Priority: ${a.priority}</div></div><span class="status ${s?'review':locked?'':'open'}">${s?'Submitted':locked?'Locked':'Open'}</span></div><p>${a.desc}</p><button class="btn primary" ${locked?'disabled':''} onclick="openAssignment('${a.id}')">${s?'View submission':locked?'Complete earlier tasks first':'Open assignment →'}</button></div>`}).join("");
+}
+function openAssignment(id){
+ const a=assignments.find(x=>x.id===id),existing=mySubmission(id);
+ document.getElementById("modalTitle").textContent=a.id+" · "+a.title;
+ document.getElementById("modalBody").innerHTML=`<div class="detail"><div class="detailbox"><b>Department</b>${a.dept}</div><div class="detailbox"><b>Assigned by</b>${a.from}</div></div><h3>Manager instructions</h3><p>${a.desc}</p><h3>Source data</h3><div class="info">${a.data}</div><h3>Required deliverables</h3><p>${a.deliver}</p><h3>Assessment focus</h3><p class="muted small">${a.criteria}</p>${existing?`<div class="feedback"><b>Previous submission</b><p>${escapeHtml(existing.answer)}</p>${existing.score!==undefined?`<div class="score">${existing.score}/100</div><p>${escapeHtml(existing.feedback||"")}</p>`:"Awaiting manager review."}</div>`:`<form id="submissionForm"><div class="field"><label for="answer">Your professional submission</label><textarea id="answer" required placeholder="Structure your report: Executive summary; calculations with formulas; interpretation; verified facts vs assumptions; recommendation; limitations and data requests."></textarea></div><div class="field" style="margin-top:10px"><label for="evidence">Supporting calculations / assumptions (optional)</label><textarea id="evidence" placeholder="Show formulas, workings, assumptions and source references."></textarea></div><p class="small muted">Submitting records your work locally in this browser. It does not send an actual email or contact a real manager.</p><button class="btn primary" type="submit">Submit for strict evaluation</button></form>`}`;
+ if(!existing){document.getElementById("submissionForm").addEventListener("submit",ev=>{ev.preventDefault();submitAssignment(id,document.getElementById("answer").value,document.getElementById("evidence").value)})}
+ openModal();
+}
+function submitAssignment(id,answer,evidence){
+ const a=assignments.find(x=>x.id===id);
+ submissions[current+"_"+id]={answer,evidence,submitted:new Date().toISOString(),status:"Submitted"};
+ save();closeModal();renderAll();showMessage("Submission recorded", "Your work has been saved in this browser. Your simulated Finance Manager can now evaluate it in the ChatGPT training conversation. This prototype does not yet perform reliable automated grading.");
+}
+function renderEmails(){
+ const all=[...emails,...customEmails];
+ document.getElementById("emailList").innerHTML=all.map(m=>`<div class="email"><div class="emailhead"><div><h3>${m.subject}</h3><div class="small muted">From: ${m.from} · To: ${m.to||"Finance Department"}</div></div><span class="tag">${m.date}</span></div><p>${escapeHtml(m.body)}</p></div>`).join("");
+ document.getElementById("dashboardEmails").innerHTML=emails.slice(0,3).map(m=>`<div class="task"><div class="taskicon">✉</div><div class="taskbody"><strong>${m.subject}</strong><div class="taskmeta">${m.from} · ${m.date}</div></div></div>`).join("");
+}
+function renderDepartments(){document.getElementById("departmentGrid").innerHTML=departments.map(d=>`<div class="card"><div class="taskicon">▥</div><h3>${d[0]}</h3><div class="small muted">${d[1]}</div><p>${d[2]}</p><span class="tag">${d[3]}</span></div>`).join("")}
+function renderFinancials(){
+ const rows=[["Revenue",12000000],["Cost of sales",-7800000],["Gross profit",4200000],["Operating expenses",-2850000],["Operating profit (EBIT)",1350000],["Interest expense",-200000],["Profit before tax",1150000],["Income tax expense",-300000],["Net income",850000]];
+ document.getElementById("incomeRows").innerHTML=rows.map((r,i)=>`<tr><td>${i===2||i===4||i===6||i===8?'<b>':''}${r[0]}${i===2||i===4||i===6||i===8?'</b>':''}</td><td class="right ${r[1]<0?'negative':''}">${r[1]<0?'('+money(-r[1])+')':money(r[1])}</td></tr>`).join("");
+}
+function renderDocs(){document.getElementById("documentGrid").innerHTML=docs.map((d,i)=>`<div class="card"><div class="taskicon">▣</div><h3>${d[0]}</h3><span class="tag">${d[1]}</span><p class="muted">${d[2]}</p><button class="btn" onclick="openDoc(${i})">Open reference</button></div>`).join("")}
+function openDoc(i){const d=docs[i];document.getElementById("modalTitle").textContent=d[0];document.getElementById("modalBody").innerHTML=`<span class="tag">${d[1]}</span><p>${d[2]}</p><div class="info">This prototype provides a document index and learning description. Detailed source templates can be added in later releases. For regulatory work, consult current official Philippine sources and qualified professionals.</div>`;openModal()}
+function renderPerformance(){
+ const mine=assignments.map(a=>mySubmission(a.id)).filter(Boolean),scores=mine.filter(s=>s.score!==undefined).map(s=>s.score);
+ document.getElementById("perfSubmitted").textContent=mine.length;document.getElementById("perfApproved").textContent=mine.filter(s=>s.status==="Approved").length;document.getElementById("perfAverage").textContent=scores.length?(scores.reduce((a,b)=>a+b,0)/scores.length).toFixed(1):"—";
+ document.getElementById("evaluationHistory").innerHTML=mine.length?mine.map((s,i)=>`<div class="task"><div class="taskbody"><strong>${assignments.find(a=>a.id===Object.keys(submissions).filter(k=>k.startsWith(current+"_"))[i]?.split("_").slice(1).join("_"))?.title||"Submitted assignment"}</strong><div class="taskmeta">${new Date(s.submitted).toLocaleString()} · ${s.status||"Submitted"}</div></div>${s.score!==undefined?`<b>${s.score}/100</b>`:"<span class='status review'>Pending review</span>"}</div>`).join(""):"<div class='empty'>No submissions yet. Complete an assignment to build your performance record.</div>";
+}
+function openCompose(){
+ document.getElementById("modalTitle").textContent="Compose internal message";
+ document.getElementById("modalBody").innerHTML=`<form id="composeForm"><div class="formgrid"><div class="field"><label>To</label><select id="to">${employees.filter(e=>e.id!==current).map(e=>`<option>${e.name} · ${e.role}</option>`).join("")}</select></div><div class="field"><label>Subject</label><input id="subject" required placeholder="Message subject"></div><div class="field full"><label>Message</label><textarea id="body" required placeholder="Write a professional internal message..."></textarea></div></div><p class="small muted">Messages are stored locally as simulated correspondence only.</p><button class="btn primary" type="submit">Save draft message</button></form>`;
+ document.getElementById("composeForm").addEventListener("submit",e=>{e.preventDefault();customEmails.unshift({from:getEmp().name,to:document.getElementById("to").value,subject:document.getElementById("subject").value,date:"Just now · Draft",body:document.getElementById("body").value});localStorage.setItem("mf_custom_emails",JSON.stringify(customEmails));closeModal();renderEmails();showMessage("Message saved","Your simulated internal message has been added to the local inbox. It has not been sent externally.")});openModal();
+}
+function downloadCSV(){
+ const rows=[["Account","Amount PHP"],["Revenue",12000000],["Cost of sales",-7800000],["Gross profit",4200000],["Operating expenses",-2850000],["Operating profit (EBIT)",1350000],["Interest expense",-200000],["Profit before tax",1150000],["Income tax expense",-300000],["Net income",850000]];
+ const csv=rows.map(r=>r.join(",")).join("\n"),blob=new Blob([csv],{type:"text/csv;charset=utf-8;"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Mandar_November_Income_Statement.csv";a.click();URL.revokeObjectURL(url);
+}
+function openModal(){document.getElementById("modalBack").classList.add("show")}
+function closeModal(){document.getElementById("modalBack").classList.remove("show")}
+function showMessage(title,msg){document.getElementById("modalTitle").textContent=title;document.getElementById("modalBody").innerHTML=`<p>${msg}</p><button class="btn primary" onclick="closeModal()">Close</button>`;openModal()}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+document.getElementById("modalBack").addEventListener("click",e=>{if(e.target.id==="modalBack")closeModal()});
+init();
+</script>
+</body>
+</html>
